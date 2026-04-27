@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset='utf-8' />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalender Kerja 2026-2027</title>
+    <link href='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css' rel='stylesheet' />
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f7f6; }
+        #calendar { max-width: 900px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #333; }
+    </style>
+</head>
+<body>
+
+    <h2>My Professional Timeline 2026-2027</h2>
+    <div id='calendar'></div>
+
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.js'></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var calendarEl = document.getElementById('calendar');
+            var calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: 'dayGridMonth',
+                initialDate: '2026-01-01',
+                headerToolbar: {
+                    left: 'prev,next today',
+                    center: 'title',
+                    right: 'dayGridMonth,timeGridWeek,listMonth'
+                },
+                locale: 'id',
+                events: [
+                    { title: 'Awal Tahun Kerja 2026', start: '2026-01-02', color: '#2c3e50' },
+                    { title: 'Evaluasi Kuartal 1', start: '2026-03-31', color: '#e67e22' },
+                    { title: 'Project Review: Fluid Systems', start: '2026-06-15', end: '2026-06-20' },
+                    { title: 'Target Sertifikasi BNSP', start: '2026-08-10', color: '#27ae60' },
+                    { title: 'Audit Sistem Otomasi', start: '2027-02-14', color: '#2980b9' },
+                    { title: 'Deadline Proyek Besar 2027', start: '2027-11-30', color: '#c0392b' }
+                ]
+            });
+            calendar.render();
+        });
+    </script>
+</body>
+</html>
